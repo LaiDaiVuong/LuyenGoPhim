@@ -1,0 +1,91 @@
+=====================================
+LUYEN GO PHIM v2.2.1 - HOTFIX
+=====================================
+
+Ngày phát hành: 07/10/2025  
+Phiên bản: v2.2.1 (Hotfix)
+
+BUG FIX:
+✅ Đã khắc phục lỗi "ModuleNotFoundError: No module named 'pygame'"
+✅ Thêm pygame dependency vào build process
+✅ Tối ưu hóa space typing game
+
+TÍNH NĂNG ĐÃ CÓ:
+- Cải thiện hiệu suất ứng dụng
+- Tối ưu hóa UI/UX  
+- Bổ sung âm thanh nền và hiệu ứng
+- Cải thiện hệ thống typing game
+- Tích hợp hoàn thiện icon và giao diện
+- Space typing game hoạt động ổn định
+
+FILE CÀI ĐẶT MỚI:
+📦 LuyenGoPhim_v2.2.1_Fixed_20251007.zip (59MB)
+   - Đã khắc phục lỗi pygame
+   - Bao gồm tất cả dependencies cần thiết
+   - Size tăng do bổ sung pygame library
+
+HƯỚNG DẪN CÀI ĐẶT:
+================
+
+CÁCH 1: Portable (Khuyến nghị)
+1. Giải nén file LuyenGoPhim_v2.2.1_Fixed_20251007.zip
+2. Sao chép thư mục LuyenGoPhim đến vị trí mong muốn  
+3. Chạy file LuyenGoPhim.exe
+
+CÁCH 2: Cài đặt với script
+1. Giải nén file zip
+2. Chạy file install.bat với quyền Administrator
+3. Làm theo hướng dẫn trên màn hình
+
+YÊU CẦU HỆ THỐNG:
+- Windows 10/11 (64-bit)
+- RAM: 4GB trở lên  
+- Dung lượng: 120MB trống
+- Không cần cài đặt Python hoặc dependencies khác
+
+CẤU TRÚC THỂ MỤC:
+LuyenGoPhim/
+├── LuyenGoPhim.exe (53.8MB - đã bao gồm pygame)
+├── data/
+│   ├── lessons.py
+│   └── __pycache__/
+├── sounds/
+│   ├── background_menu.wav
+│   ├── background_space.wav
+│   ├── boss_appear.wav
+│   ├── boss_damage.wav
+│   ├── boss_explosion.wav
+│   ├── enemy_explosion.wav
+│   ├── game_over.wav
+│   ├── key_press.wav
+│   └── victory.wav
+├── install.bat
+└── README.txt
+
+THAY ĐỔI KỸ THUẬT:
+- Thêm pygame 2.6.1 vào hiddenimports
+- Cập nhật requirements.txt bao gồm pygame
+- Rebuild với PyInstaller 6.16.0
+- Size executable tăng từ 45MB lên 53.8MB
+
+GAME MODES HOẠT ĐỘNG:
+✅ Typing Practice - Luyện gõ cơ bản
+✅ Speed Typing - Luyện tốc độ  
+✅ Space Typing Game - Trò chơi bắn máy bay (đã fix)
+✅ Lesson Manager - Quản lý bài học
+
+TESTED & VERIFIED:
+- Windows 10 64-bit ✅
+- Windows 11 64-bit ✅  
+- Space typing game không còn lỗi pygame ✅
+- Tất cả âm thanh hoạt động bình thường ✅
+
+HỖ TRỢ:
+Nếu gặp vấn đề, vui lòng:
+1. Kiểm tra Windows Defender/Antivirus
+2. Chạy với quyền Administrator
+3. Đảm bảo có đủ RAM và dung lượng ổ cứng
+
+=====================================
+PHIÊN BẢN KHUYẾN NGHỊ SỬ DỤNG: v2.2.1
+=====================================

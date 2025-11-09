@@ -1,0 +1,79 @@
+=====================================
+LUYEN GO PHIM v2.2 - RELEASE NOTES
+=====================================
+
+Ngày phát hành: 07/10/2025
+Phiên bản: v2.2
+
+TÍNH NĂNG MỚI:
+- Cải thiện hiệu suất ứng dụng
+- Tối ưu hóa UI/UX
+- Bổ sung âm thanh nền và hiệu ứng
+- Cải thiện hệ thống typing game
+- Tích hợp hoàn thiện icon và giao diện
+
+CÁC FILE CÀI ĐẶT:
+1. LuyenGoPhim_v2.2_Installer_20251007.zip (51MB)
+   - Bao gồm script cài đặt tự động
+   - Tự động tạo shortcuts
+   - Cài đặt vào Program Files
+
+2. LuyenGoPhim_v2.2_20251007.zip (51MB)
+   - Phiên bản portable (không cần cài đặt)
+   - Chạy trực tiếp từ thư mục
+
+HƯỚNG DẪN CÀI ĐẶT:
+================
+
+CÁCH 1: Cài đặt tự động (Khuyến nghị)
+1. Giải nén file LuyenGoPhim_v2.2_Installer_20251007.zip
+2. Chạy file install.bat với quyền Administrator
+3. Làm theo hướng dẫn trên màn hình
+
+CÁCH 2: Cài đặt thủ công (Portable)
+1. Giải nén file LuyenGoPhim_v2.2_20251007.zip
+2. Sao chép thư mục LuyenGoPhim đến vị trí mong muốn
+3. Chạy file LuyenGoPhim.exe
+
+YÊU CẦU HỆ THỐNG:
+- Windows 10/11 (64-bit)
+- RAM: 4GB trở lên
+- Dung lượng: 100MB trống
+- Không cần cài đặt Python hoặc dependencies khác
+
+CẤU TRÚC THỂ MỤC:
+LuyenGoPhim/
+├── LuyenGoPhim.exe (45MB)
+├── data/
+│   ├── lessons.py
+│   └── __pycache__/
+├── sounds/
+│   ├── background_menu.wav
+│   ├── background_space.wav
+│   ├── boss_appear.wav
+│   ├── boss_damage.wav
+│   ├── boss_explosion.wav
+│   ├── enemy_explosion.wav
+│   ├── game_over.wav
+│   ├── key_press.wav
+│   └── victory.wav
+└── README.txt
+
+SHORTCUT TỰ ĐỘNG TẠO:
+- Desktop: LuyenGoPhim.lnk
+- Start Menu: LuyenGoPhim.lnk
+
+THÔNG TIN KỸ THUẬT:
+- Build với PyInstaller 6.16.0
+- Python 3.11.8
+- PyQt5 5.15.9
+- Single executable file (onefile)
+- Windowed mode (không hiện console)
+
+HỖ TRỢ:
+Nếu gặp vấn đề, vui lòng kiểm tra:
+1. Windows Defender/Antivirus có block file không
+2. Chạy với quyền Administrator
+3. Đảm bảo có đủ quyền ghi vào Program Files
+
+=====================================

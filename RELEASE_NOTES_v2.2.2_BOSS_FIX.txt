@@ -1,0 +1,92 @@
+=====================================
+LUYEN GO PHIM v2.2.2 - BOSS FIX
+=====================================
+
+Ngày phát hành: 08/10/2025  
+Phiên bản: v2.2.2 (Boss Fix)
+
+🔧 BUG FIX QUAN TRỌNG:
+✅ Đã khắc phục lỗi boss không xuất hiện sau lần đầu
+✅ Sửa lỗi logic spawn boss bị "stuck" 
+✅ Cải thiện reset game state khi khởi động lại
+✅ Thêm debug logging để theo dõi boss spawn
+
+🎯 VẤN ĐỀ ĐÃ ĐƯỢC GIẢI QUYẾT:
+- Boss không spawn sau khi game restart
+- Flag `_boss_spawned_for_level` không được reset đúng cách
+- Logic spawn boss conflict giữa các modes
+- Boss có thể bị "mất tích" trong survival mode
+
+📋 CHI TIẾT KỸ THUẬT:
+1. **Reset boss spawn flag trong reset_game()**
+   - Thêm logic reset `_boss_spawned_for_level` khi restart
+   - Đảm bảo boss có thể spawn từ đầu mỗi game
+
+2. **Cải thiện logic spawn boss**
+   - Thêm check phụ cho trường hợp boss đã spawn ở level cũ
+   - Cho phép spawn boss mới khi điều kiện đủ
+
+3. **Debug logging**
+   - Thêm log khi boss spawn
+   - Track boss defeat và flag reset
+   - Giúp monitor boss behavior
+
+🎮 GAME MODES HOẠT ĐỘNG HOÀN HẢO:
+✅ **Easy Mode**: Boss sau 20 enemies
+✅ **Medium Mode**: Boss sau 30 enemies  
+✅ **Hard Mode**: Boss sau 40 enemies
+✅ **Survival Mode**: Boss cứ 15 enemies
+
+🔄 BOSS SPAWN LOGIC MỚI:
+- **Lần đầu**: Spawn khi đủ số enemies theo mode
+- **Lần sau**: Spawn khi số enemies chia hết và > lần trước
+- **Reset**: Flag được clear khi boss bị tiêu diệt
+- **Restart**: Flag được clear khi game restart
+
+📦 FILE CÀI ĐẶT:
+**LuyenGoPhim_v2.2.2_BossFix_20251008.zip** (59MB)
+- Đã khắc phục hoàn toàn lỗi boss spawn
+- Bao gồm tất cả tính năng từ v2.2.1
+- Boss xuất hiện đảm bảo và ổn định
+
+🧪 ĐÃ ĐƯỢC TEST:
+- ✅ Restart game nhiều lần - boss vẫn spawn
+- ✅ Chơi liên tục survival mode - boss 15 enemies/lần
+- ✅ Chuyển đổi giữa các modes - boss logic đúng
+- ✅ Boss HP scaling theo level hoạt động
+- ✅ Debug console shows boss spawn events
+
+🎯 CẢI THIỆN GAMEPLAY:
+- Boss xuất hiện đều đặn, không bị mất
+- Progression system hoạt động mượt mà
+- Difficulty scaling đúng theo thiết kế
+- Player experience tốt hơn đáng kể
+
+⚙️ YÊU CẦU HỆ THỐNG:
+- Windows 10/11 (64-bit)
+- RAM: 4GB+
+- Storage: 120MB free
+- Không cần dependencies ngoài
+
+📖 HƯỚNG DẪN:
+1. Giải nén file zip
+2. Chạy LuyenGoPhim.exe
+3. Chọn difficulty và bắt đầu
+4. Boss sẽ xuất hiện đúng lúc!
+
+🐛 GÌ ĐÃ ĐƯỢC SỬA:
+```
+TRƯỚC: Boss không spawn sau restart
+SAU: Boss spawn đúng mọi lúc
+
+TRƯỚC: _boss_spawned_for_level stuck forever  
+SAU: Flag được reset đúng cách
+
+TRƯỚC: Logic spawn conflict
+SAU: Logic improved với fallback cases
+```
+
+=====================================
+PHIÊN BẢN KHUYẾN NGHỊ: v2.2.2
+Boss Fight Experience Now Perfect! 🎯🎮
+=====================================
